@@ -1,7 +1,7 @@
-# Project: serene-mind-connect
+# Project: creative-showcase
 
 ## Summary
-Personalized online counseling page for psychiatrists, integrating Calendly for scheduling and Stripe for secure bookings.
+A personal portfolio website showcasing a freelance graphic designer's work, skills, and contact information.
 
 ## Original Prompt
-Give me a page about my job (psychiatrist) that does online councaling, i want a calendar imported from calendly and a booking from stripe
+A personal portfolio website for a freelance graphic designer

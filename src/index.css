@@ -1,20 +1,12 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@theme {
-  --color-background: #020617;
-  --color-foreground: #ffffff;
-  --radius-xl: 1rem;
-  --radius-2xl: 1.5rem;
-}
-
-:root {
-  background-color: #020617;
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background-color: #0c0a09; /* Dark theme background */
   color: white;
-}
-
-/* Custom Glassmorphism for Tailwind v4 */
-@utility glass {
-  background-color: theme('colors.sky.950'); /* Original opacity was / 0.2, removed for build fix. Opacity needs to be applied separately. */
-  backdrop-filter: blur(12px);
-  border: 1px solid theme('colors.sky.400'); /* Original opacity was / 0.1, removed for build fix. Opacity needs to be applied separately. */
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
 }
